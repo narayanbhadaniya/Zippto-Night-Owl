@@ -1,0 +1,13 @@
+,issue,rows
+0,Raw rows,340249
+1,"Rows stamped in UTC (legacy_pos, ends with Z) -> +5:30",102224
+2,Rows with non-standard city spelling,102359
+3,Duplicate rows (same order_id) removed,3702
+4,  of which exact copies,1133
+5,  of which refund rows,123
+6,"Test orders removed (is_test / C_TEST_QA, gmv=1)",900
+7,Rows after dedup + test removal,335647
+8,"  refund rows (negative GMV, kept as refunds)",10005
+9,  cancelled rows (excluded),8661
+10,Clean delivered orders,316981
+11,Orders whose night/day flag changes after UTC fix,17377

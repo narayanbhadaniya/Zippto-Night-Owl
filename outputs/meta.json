@@ -1,0 +1,11 @@
+{
+ "srm_p": 0.33887923920748797,
+ "city_balance_p": 0.49248947810412347,
+ "night_fee_by_group": {
+  "control": 25.0,
+  "free_delivery": 0.0
+ },
+ "nights": 56,
+ "store_nights": 896,
+ "zero_order_store_nights": 0
+}
